@@ -27,8 +27,10 @@ public class CheckoutSessionController {
         log.info("Creating checkout session");
 
 
-       String response = checkoutSessionService.createCheckoutSession(checkoutSessionRequest);
+      String response = checkoutSessionService.createCheckoutSession(checkoutSessionRequest);
 
+
+       
         return response;
     }
 }
