@@ -8,8 +8,9 @@ public enum ErrorResponseEnum {
 
     GATWAY_TIMEOUT("30004", "Gateway timeout, please try again later"),
 
-    SERVICE_UNAVAILABLE("30003", "Service is currently unavailable, please try   later");   
+    SERVICE_UNAVAILABLE("30003", "Service is currently unavailable, please try   later") ,  
   
+    WEBHOOK_PROCESSING_ERROR("30006", "Error processing Stripe webhook event");
     
 
 
